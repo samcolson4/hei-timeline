@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-16T02:25:05.599356+00:00",
+  "generated_at": "2026-12-16T17:19:47.468186+00:00",
   "items": [
+    {
+      "id": 859904,
+      "title": "1709 \u2018Avengers: Doomsday\u2019 and \u2018Dune: Part Three\u2019",
+      "slug": "avengers-doomsday-and-dune-part-three",
+      "url": "https://www.heinetwork.tv/on-cinema-at-the-cinema/season-17/avengers-doomsday-and-dune-part-three/",
+      "air_date": "2026-12-16",
+      "poster_url": "https://www.heinetwork.tv/wp-content/uploads/2026/12/1709-hero-scaled.webp",
+      "category": "on-cinema-at-the-cinema",
+      "season_name": null,
+      "season_number": null,
+      "is_live": false,
+      "is_coming_soon": false,
+      "length": "\t15:21",
+      "youtube_url": null
+    },
     {
       "id": 856052,
       "title": "1708 \u2018Zero A.D.: The Birth of Christ\u2019 and \u2018The Debut\u2019",
