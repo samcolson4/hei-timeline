@@ -1,19 +1,49 @@
 {
-  "generated_at": "2026-12-24T13:59:20.867689+00:00",
+  "generated_at": "2026-12-25T13:57:16.738263+00:00",
   "items": [
+    {
+      "id": 864886,
+      "title": "The Dootle Dots Movie",
+      "slug": "the-dootle-dots-movie",
+      "url": "https://www.heinetwork.tv/more/the-dootle-dots-movie/",
+      "air_date": "2026-12-25",
+      "poster_url": "https://www.heinetwork.tv/wp-content/uploads/2026/12/the-dootle-dots-movie-poster-scaled.webp",
+      "category": "more",
+      "season_name": null,
+      "season_number": null,
+      "is_live": false,
+      "is_coming_soon": false,
+      "length": "2:27:18",
+      "youtube_url": null
+    },
     {
       "id": 859904,
       "title": "1709 \u2018Avengers: Doomsday\u2019 and \u2018Dune: Part Three\u2019",
       "slug": "avengers-doomsday-and-dune-part-three",
       "url": "https://www.heinetwork.tv/on-cinema-at-the-cinema/season-17/avengers-doomsday-and-dune-part-three/",
-      "air_date": "2026-12-16",
+      "air_date": "2026-12-24",
       "poster_url": "https://www.heinetwork.tv/wp-content/uploads/2026/12/1709-hero-scaled.webp",
       "category": "on-cinema-at-the-cinema",
       "season_name": null,
       "season_number": null,
       "is_live": false,
       "is_coming_soon": false,
-      "length": "\t15:21",
+      "length": "15:21",
+      "youtube_url": null
+    },
+    {
+      "id": 864361,
+      "title": "1710 \u2018Jumanji: The Open World\u2019 and \u2018Mr. Irrelevant: The John Tuggle Story\u2019",
+      "slug": "jumanji-the-open-world-and-mr-irrelevant-the-john-tuggle-story",
+      "url": "https://www.heinetwork.tv/on-cinema-at-the-cinema/season-17/jumanji-the-open-world-and-mr-irrelevant-the-john-tuggle-story/",
+      "air_date": "2026-12-16",
+      "poster_url": "https://www.heinetwork.tv/wp-content/uploads/2026/12/17-10-hero-scaled.webp",
+      "category": "on-cinema-at-the-cinema",
+      "season_name": null,
+      "season_number": null,
+      "is_live": false,
+      "is_coming_soon": false,
+      "length": "15:27",
       "youtube_url": null
     },
     {
